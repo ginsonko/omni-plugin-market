@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "generatedAt": "2026-11-08T19:56:54.892Z",
+ "plugins": [
+  {
+   "id": "block-garble",
+   "name": "屏蔽乱码",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "desc": "在内置的乱码折叠之外，把模型吐出来的思考过程（<think> 段）整段隐藏，点开还能看原文。",
+   "author": "万能创作终端",
+   "tags": [
+    "日常问答",
+    "编程"
+   ],
+   "permissions": [
+    "chat:filter"
+   ],
+   "sha256": "3b9c4d489712932dcffd9fa8b021862c42694c80df26c6b4e994b79b31930880",
+   "size": 1070,
+   "file": "plugins/block-garble/1.0.0.zip",
+   "screenshots": [],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-11-08T19:56:54.892Z"
+  },
+  {
+   "id": "live-seller",
+   "name": "直播带货助手",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "desc": "直播带货的话术和排品：带一个写直播脚本的技能、几段常用提示词，首页加一个入口。",
+   "author": "万能创作终端",
+   "tags": [
+    "直播",
+    "运营"
+   ],
+   "permissions": [
+    "bundle:skills",
+    "bundle:prompts",
+    "home:items"
+   ],
+   "sha256": "403582bb9ab61dea79692f752161f782dcdc4c8888969dee18a1a2a65be6c993",
+   "size": 1842,
+   "file": "plugins/live-seller/1.0.0.zip",
+   "screenshots": [],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-11-08T19:56:54.892Z"
+  },
+  {
+   "id": "moto-demo",
+   "name": "摩托车示例",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "desc": "在输入框旁边放一辆小摩托，点一下就跑起来。用来看插槽小部件是怎么写的。",
+   "author": "万能创作终端",
+   "tags": [
+    "示例"
+   ],
+   "permissions": [
+    "ui:slot"
+   ],
+   "sha256": "0b1a8ebef2bb3a3391c267759cc4ace9a6bc5a4aedcd8681a66fb49d6ef86915",
+   "size": 1272,
+   "file": "plugins/moto-demo/1.0.0.zip",
+   "screenshots": [],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-11-08T19:56:54.892Z"
+  },
+  {
+   "id": "quick-manju",
+   "name": "快速漫剧",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "desc": "跳过首尾帧衔接，每个镜头直接文生图：出片更快、更省钱，代价是镜头之间接得没那么顺。",
+   "author": "万能创作终端",
+   "tags": [
+    "漫剧"
+   ],
+   "permissions": [
+    "flow:params"
+   ],
+   "sha256": "aab74d61945b4721c2caeb8e8efc30edfe498e70c0433528cdcec6e973b958b8",
+   "size": 460,
+   "file": "plugins/quick-manju/1.0.0.zip",
+   "screenshots": [],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-11-08T19:56:54.892Z"
+  },
+  {
+   "id": "x-ops",
+   "name": "X 账号运营",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "desc": "X（推特）账号的选题和发帖：带一个写推文串的技能、几段常用提示词，首页加一个入口。",
+   "author": "万能创作终端",
+   "tags": [
+    "运营",
+    "账号运营"
+   ],
+   "permissions": [
+    "bundle:skills",
+    "bundle:prompts",
+    "home:items"
+   ],
+   "sha256": "53729a2e807848cd73d5e52c6e24cccfddbfe82a745aea75cb0f67d9d95f7ce4",
+   "size": 1609,
+   "file": "plugins/x-ops/1.0.0.zip",
+   "screenshots": [],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-11-08T19:56:54.892Z"
+  }
+ ]
+}
