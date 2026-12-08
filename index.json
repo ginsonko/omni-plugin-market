@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generatedAt": "2026-11-08T19:56:54.892Z",
+ "generatedAt": "2026-12-08T16:08:03.936Z",
  "plugins": [
   {
    "id": "block-garble",
@@ -23,6 +23,120 @@
    "official": true,
    "downloads": 0,
    "updatedAt": "2026-11-08T19:56:54.892Z"
+  },
+  {
+   "id": "cloud-compute",
+   "name": "云算力站",
+   "version": "1.1.1",
+   "apiVersion": 2,
+   "desc": "多云与多号 GPU/CPU 弹性算力控制台：通过本机守护进程联网接口连接 Colab、GCP 与局域网节点，按需发起批量云端任务与自动调度，内置四态看门狗与用完即毁护栏，提供外部 MCP 工具服务器供全部智能体调用。（0.7.9 需本机已装 Node.js，后续 0.7.10 起免环境自动直连）",
+   "author": "官方插件",
+   "tags": [
+    "云算力",
+    "GPU调度",
+    "看门狗",
+    "Colab",
+    "批量任务"
+   ],
+   "permissions": [
+    "ui:open",
+    "commands",
+    "storage",
+    "net",
+    "tasks:read",
+    "tasks:run",
+    "ui:slot",
+    "bundle:skills",
+    "bundle:prompts",
+    "bundle:mcp",
+    "home:items"
+   ],
+   "sha256": "8e5b4f5c419367975beb167a1fade09cb4b41d1b133f0988d70efbdc593663b1",
+   "size": 155392,
+   "file": "plugins/cloud-compute/1.1.1.zip",
+   "screenshots": [
+    "plugins/cloud-compute/shots/0.png",
+    "plugins/cloud-compute/shots/1.png"
+   ],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-12-08T16:08:03.936Z"
+  },
+  {
+   "id": "cloud-vault",
+   "name": "云端冷库",
+   "version": "1.1.1",
+   "apiVersion": 2,
+   "desc": "30TB 云端冷库归档与安全清理控制台：通过联网同步上传下载实现 Google Drive 大文件断点续传，内置 740GB 滚动日限防 403 水位闸、本地文件扫描归档与召回、SHA256 核验清理、零知识加密及一键自动拉起任务，附带外部 MCP 工具服务器。（0.7.9 需本机已装 Node.js，后续 0.7.10 起免环境自动直连）",
+   "author": "官方插件",
+   "tags": [
+    "云端冷库",
+    "磁盘瘦身",
+    "断点续传",
+    "零知识加密",
+    "30TB"
+   ],
+   "permissions": [
+    "ui:open",
+    "commands",
+    "storage",
+    "net",
+    "files",
+    "tasks:run",
+    "ui:slot",
+    "bundle:skills",
+    "bundle:prompts",
+    "bundle:mcp",
+    "home:items"
+   ],
+   "sha256": "8068d36fc0160cf47cdbed0a7de70aec7794211cdf39210ffdf17fd3fcf5a654",
+   "size": 135463,
+   "file": "plugins/cloud-vault/1.1.1.zip",
+   "screenshots": [
+    "plugins/cloud-vault/shots/0.png",
+    "plugins/cloud-vault/shots/1.png"
+   ],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-12-08T16:08:03.936Z"
+  },
+  {
+   "id": "google-creative",
+   "name": "Google 创意通道",
+   "version": "1.1.1",
+   "apiVersion": 2,
+   "desc": "原生真 4K 生图、Veo 3.1 带音视频与批量云渲染三通道工作台：联网调用接口直连官方模型，支持本地素材导入与成片保存、按分镜发起批量任务生成，并附带外部 MCP 工具服务器与云算力站自动联动。（0.7.9 需本机已装 Node.js，后续 0.7.10 起免环境自动直连）",
+   "author": "官方插件",
+   "tags": [
+    "4K生图",
+    "Veo视频",
+    "批量渲染",
+    "智能路由",
+    "Google"
+   ],
+   "permissions": [
+    "ui:open",
+    "commands",
+    "storage",
+    "net",
+    "files",
+    "tasks:run",
+    "ui:slot",
+    "bundle:skills",
+    "bundle:prompts",
+    "bundle:mcp",
+    "home:items"
+   ],
+   "sha256": "1222b3ab1ffc400f27a4f5b8655446de08934b2b2e97db4266829547cdae3d71",
+   "size": 141370,
+   "file": "plugins/google-creative/1.1.1.zip",
+   "screenshots": [
+    "plugins/google-creative/shots/0.png",
+    "plugins/google-creative/shots/1.png"
+   ],
+   "official": true,
+   "downloads": 0,
+   "updatedAt": "2026-12-08T16:08:03.936Z"
   },
   {
    "id": "live-seller",
